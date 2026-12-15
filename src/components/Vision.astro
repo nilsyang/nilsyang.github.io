@@ -2,15 +2,15 @@
 const ideas = [
   {
     title: 'Transitions are the signal',
-    body: 'How and when the sleeping brain and body change state carries information that stage summaries discard. My work shows that this information is reliable within a person and relates to how they adapt to a change in sleep schedule.',
+    body: 'How and when the sleeping brain and body change state carries information beyond sleep stage summaries. My work shows that this information is reliable within a person and relates to how they adapt to a change in sleep schedule.',
   },
   {
     title: 'Timing matters',
-    body: "The same state means different things early and late in the night, because the body's homeostatic and circadian conditions differ. Sleep measures should reflect when things happen, not just what happens.",
+    body: "The same sleep stage means different things early and late in the night, because the sleep homeostatic and circadian conditions differ. Sleep measures should reflect when things happen, not just what happens.",
   },
   {
     title: 'Measures people can use',
-    body: 'I aim to develop sleep metrics from scalable signals, including wearables, and to validate them against how people actually feel and function. Because entry into deeper sleep leaves a trace in heart rate and breathing, brain imaging can serve as a reference for these signals.',
+    body: 'I aim to develop sleep metrics from scalable signals, including wearables, and to validate them against how people actually feel and function. Entry into deeper sleep produces measurable changes in heart rate and breathing. Because brain imaging captures the transition itself, it can serve as a reference for identifying which cardiorespiratory changes reliably mark these brain-state transitions.',
   },
 ];
 
@@ -21,49 +21,40 @@ const linkStyle = 'color: var(--color-primary);';
   <div class="section-inner">
     <p class="section-label">Research Vision</p>
     <h2 style="font-size: clamp(27px, 3vw, 48px); margin-bottom: 1.5rem;">
-      Measuring sleep as a process, not a set of labels
+      Measuring sleep as a process
     </h2>
 
     <div>
       <p style="margin: 0 0 1em;">
-        For more than fifty years, sleep has been described by assigning one of five labels to every
+        For more than fifty years, sleep has been described by assigning one of five stages to every
         30 seconds of the night. This framework has served clinical sleep medicine well, but it has
-        real limits. Trained experts agree on these labels only about 83% of the time, and they
-        disagree most at the moments when sleep is changing from one state to another. Much of the
-        newest technology, from consumer wearables to large AI models, has inherited this framework.
-        Wearables try to predict stage labels from signals that cannot see the brain, and AI models
-        often compress an entire night into a single summary.
+        real limits. Trained experts agree on these stages only about 83% of the time, and they
+        disagree most at the moments when sleep is transitioning from one stage to another. Much of
+        the newest technology, from applied large AI models to consumer wearables, has inherited
+        this framework. However, research has shown that wearables are better at detecting
+        transitions, not stage itself.
       </p>
       <p style="margin: 0 0 2.5rem; font-weight: 600; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.4;">
-        My research asks a different question: what does sleep look like when we stop forcing it
-        into fixed categories?
+        My research asks a different question: what does sleep look like when we emphasize
+        transitions but not stages?
       </p>
 
       <h3 style="font-size: clamp(18px, 1.6vw, 22px); margin-bottom: 0.75rem;">What I have shown so far</h3>
       <p style="margin: 0 0 1em; color: var(--color-secondary);">
         Using whole-night simultaneous EEG–fMRI, I found that the sleeping brain moves through more
         distinct states than the five conventional stages, including reproducible substates within
-        N2 sleep, and that transitions between them follow a stable, structured pattern across nights
+        N2 sleep
         (<a href="https://doi.org/10.7554/eLife.98739" target="_blank" rel="noopener noreferrer" style={linkStyle}><em>eLife</em>, 2024</a>).
       </p>
-      <p style="margin: 0 0 1em; color: var(--color-secondary);">
+      <p style="margin: 0 0 2.5rem; color: var(--color-secondary);">
         Building on this, I developed a model of whole-night brain imaging, built without sleep-stage
         labels, that separates light and deep states falling mostly within N2 sleep. Entry into the
-        deep state is marked by a brief slowing of heart rate and breathing. Applied unchanged to
+        deep state from light states is marked by a brief slowing of heart rate and breathing. Applied unchanged to
         another night and to an independent group of people, the model kept its relationship to sleep
         stages, and each person's transition probabilities stayed reliable across a week. People who
         were less likely to leave the light state adapted more slowly to a prescribed home sleep
         schedule
         (<a href="https://doi.org/10.21203/rs.3.rs-11815048/v1" target="_blank" rel="noopener noreferrer" style={linkStyle}>preprint, 2026</a>).
-        I have also applied deep-learning sleep staging to EEG–fMRI that reaches human-level agreement
-        and links conventional stages to MRI-defined brain states
-        (<a href="https://doi.org/10.64898/2026.11.24.768884" target="_blank" rel="noopener noreferrer" style={linkStyle}>preprint, 2026</a>).
-      </p>
-      <p style="margin: 0 0 2.5rem; color: var(--color-secondary);">
-        This builds on my earlier work in more than 8,300 adolescents from the ABCD Study, which
-        showed that insufficient sleep impairs neurocognitive development
-        (<a href="https://doi.org/10.1016/S2352-4642(22)00188-2" target="_blank" rel="noopener noreferrer" style={linkStyle}><em>The Lancet Child &amp; Adolescent Health</em>, 2022</a>).
-        That work measured how much people sleep. My current work measures how sleep progresses.
       </p>
 
       <h3 style="font-size: clamp(18px, 1.6vw, 22px); margin-bottom: 0.75rem;">Where I am going</h3>
@@ -88,15 +79,10 @@ const linkStyle = 'color: var(--color-primary);';
     </div>
 
     <div>
-      <p style="margin: 0 0 1em;">
+      <p style="margin: 0;">
         The goal is a new generation of sleep measures that are grounded in physiology, reliable
         within the individual, and useful for improving sleep in daily life and for assessing
         disorders in which sleep fails to deepen.
-      </p>
-      <p style="margin: 0; color: var(--color-secondary);">
-        I welcome conversations with researchers, clinicians, and industry teams working on sleep
-        measurement, wearables, and digital health —
-        <a href="#contact" style={linkStyle}>get in touch</a>.
       </p>
     </div>
   </div>
