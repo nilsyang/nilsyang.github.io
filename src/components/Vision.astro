@@ -70,9 +70,9 @@ const linkStyle = 'color: var(--color-primary);';
       <p style="margin: 0 0 1.25rem; color: var(--color-secondary);">My next work builds on three ideas:</p>
     </div>
 
-    <div style="
+    <div class="ideas-grid" style="
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.25rem;
       margin-bottom: 2.5rem;
     ">
@@ -101,3 +101,11 @@ const linkStyle = 'color: var(--color-primary);';
     </div>
   </div>
 </section>
+
+<style>
+  @media (max-width: 1100px) {
+    .ideas-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
